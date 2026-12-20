@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="RailwayTest">
+    <classes>
+    
+       <class name="com.railway.RailwayReservationSystem.HomePageTest"/>
+         <class name="com.railway.RailwayReservationSystem.LoginTest"/>
+          <class name="com.railway.RailwayReservationSystem.RegisterTest"/>
+           <class name="com.railway.RailwayReservationSystem.SearchTrainTest"/>
+            <class name="com.railway.RailwayReservationSystem.TrainSearchResultTest"/>
+            
+            
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
